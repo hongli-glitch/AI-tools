@@ -28,28 +28,7 @@ How to trigger:
 Path:
 - [skills/jira-epic-update/SKILL.md](skills/jira-epic-update/SKILL.md)
 
-### 2. `jira-epic-task-fast`
-
-Purpose:
-- Handle the fastest path for an already existing Jira epic
-- Move the epic forward, usually to `Developing`
-- Optionally reassign the epic or task
-- Create a linked Jira task quickly
-
-Strengths:
-- Fewer API calls than the full epic skill
-- Best for repeated daily execution when the epic already exists
-- Uses the same Developing transition field bundle as the full epic skill
-
-How to trigger:
-- Provide an existing epic key
-- Ask to move an epic status quickly
-- Ask to update Product Manager, assignee, or create a linked task for an existing epic
-
-Path:
-- [skills/jira-epic-task-fast/SKILL.md](skills/jira-epic-task-fast/SKILL.md)
-
-### 3. `prd-create-confluence`
+### 2. `prd-create-confluence`
 
 Purpose:
 - Generate a structured PRD from rough context, POP notes, BRD notes, or meeting notes
@@ -70,7 +49,7 @@ How to trigger:
 Path:
 - [skills/prd-create-confluence/SKILL.md](skills/prd-create-confluence/SKILL.md)
 
-### 4. `prd-review-wfm-asset`
+### 3. `prd-review-wfm-asset`
 
 Purpose:
 - Review PRDs for SPX WFM, WMS WFM, and Asset Management scenarios
@@ -94,7 +73,6 @@ Path:
 ```text
 skills/
   jira-epic-update/
-  jira-epic-task-fast/
   prd-create-confluence/
   prd-review-wfm-asset/
 ```
@@ -117,7 +95,6 @@ Copy the desired skill folders into your local Codex skills directory:
 ```bash
 mkdir -p ~/.codex/skills
 cp -R skills/jira-epic-update ~/.codex/skills/
-cp -R skills/jira-epic-task-fast ~/.codex/skills/
 cp -R skills/prd-create-confluence ~/.codex/skills/
 cp -R skills/prd-review-wfm-asset ~/.codex/skills/
 ```
