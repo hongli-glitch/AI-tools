@@ -51,12 +51,11 @@ Always read these references before drafting:
 
 If the task is in supply chain WFM or Asset Management, also read:
 
-- [/Users/hong.li/.codex/skills/prd-review-wfm-asset/SKILL.md](/Users/hong.li/.codex/skills/prd-review-wfm-asset/SKILL.md)
+- `skills/prd-review-wfm-asset/SKILL.md`
 
 If the user also expects Jira task and epic handling, read:
 
-- [/Users/hong.li/.codex/skills/jira-epic-update/SKILL.md](/Users/hong.li/.codex/skills/jira-epic-update/SKILL.md)
-- [/Users/hong.li/.codex/skills/jira-epic-task-fast/SKILL.md](/Users/hong.li/.codex/skills/jira-epic-task-fast/SKILL.md)
+- `skills/jira-epic-update/SKILL.md`
 
 ## Workflow
 
