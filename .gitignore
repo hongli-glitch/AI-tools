@@ -1,0 +1,9 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+token.json
+credentials.json
+node_modules/
+dist/

@@ -1,0 +1,3 @@
+display_name: PRD Review WFM Asset
+short_description: Review SPX WFM, WMS WFM, and Asset Management PRDs with historical and cross-functional rigor.
+default_prompt: Review a Workforce or Asset Management PRD by first searching historical documents, then identify only real issues from technical, interaction, QA, and business perspectives.

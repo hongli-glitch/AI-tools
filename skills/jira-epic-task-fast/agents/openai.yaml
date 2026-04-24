@@ -1,0 +1,4 @@
+version: 1
+display_name: Jira Epic Task Fast
+short_description: Fast path for an existing Jira epic: move status, create linked task, and update PRD linkage.
+default_prompt: Use the existing epic to move workflow status if needed, create a linked Jira task quickly, attach the PRD link, and verify epic and task linkage with minimal back-and-forth.

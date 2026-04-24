@@ -1,0 +1,4 @@
+version: 1
+display_name: PRD Create Confluence
+short_description: Generate and create Confluence PRDs from rough context using the team template plus built-in PRD checks.
+default_prompt: Create a PRD from the provided business context and parent Confluence directory, follow the standard template, then self-check for historical logic, state machine, permission points, and edge cases before creating the page.

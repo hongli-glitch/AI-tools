@@ -1,0 +1,3 @@
+display_name: Jira Epic Update
+short_description: Automate Shopee Jira epic updates for WFM and Asset PM workflows.
+default_prompt: Handle Shopee Jira epic workflow updates, including POP reassignment, epic creation, PRD field updates, Developing transition, and linked task creation.
